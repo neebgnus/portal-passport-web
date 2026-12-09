@@ -1,0 +1,1426 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="450" height="255" viewBox="0 0 450 255">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,255)" d="M274 39H410.001V201H274Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,255)" d="M274.5 120C274.5 163.988 304.723 199.648 342 199.648 379.277 199.648 409.5 163.988 409.5 120 409.5 163.988 379.277 199.648 342 199.648 304.723 199.648 274.5 163.988 274.5 120M409.5 120V120C409.5 120 409.5 120 409.5 120M342 40.352C304.723 40.352 274.5 76.012 274.5 120 274.5 76.012 304.723 40.352 342 40.352 379.277 40.352 409.5 76.012 409.5 120 409.5 76.012 379.277 40.352 342 40.352M409.5 120V120C409.5 120 409.5 120 409.5 120"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,255)" d="M251 227V13H403.265L433 100.613V154.387L408.356 227Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1,0,0,-1,0,255)" d="M252 120C252 178.652 292.293 226.199 342 226.199 391.707 226.199 432 178.652 432 120 432 178.652 391.707 226.199 342 226.199 292.293 226.199 252 178.652 252 120M432 120V120C432 120 432 120 432 120M342 13.801C292.293 13.801 252 61.348 252 120 252 61.348 292.293 13.801 342 13.801 391.707 13.801 432 61.348 432 120 432 61.348 391.707 13.801 342 13.801M432 120V120C432 120 432 120 432 120"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,0,255)" d="M229 247.5V7.5H401.398L442.125 127.5 401.398 247.5Z"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0-12.75H454.5V255H0Z"/>
+</clipPath>
+<clipPath id="clip_9">
+<path transform="matrix(1,0,0,-1,0,255)" d="M229.5 120C229.5 193.316 279.867 252.75 342 252.75 393.162 252.75 436.345 212.458 450 157.294 436.345 212.458 393.162 252.75 342 252.75 279.867 252.75 229.5 193.316 229.5 120M229.5 120C229.5 67.022 255.796 21.294 293.829 0 255.796 21.294 229.5 67.022 229.5 120M390.171 0C418.91 16.091 440.945 46.126 450 82.706 440.945 46.126 418.91 16.091 390.171 0"/>
+</clipPath>
+<clipPath id="clip_10">
+<path transform="matrix(1,0,0,-1,0,255)" d="M206 247.5V7.5H401.398L442.125 127.5 401.398 247.5Z"/>
+</clipPath>
+<clipPath id="clip_11">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0-39.301H477V279.301H0Z"/>
+</clipPath>
+<clipPath id="clip_12">
+<path transform="matrix(1,0,0,-1,0,255)" d="M413.702 255C427.752 244.587 440.063 231.202 450 215.596 440.063 231.202 427.752 244.587 413.702 255ZM270.298 255C232.275 226.821 207 176.894 207 120 207 176.894 232.275 226.821 270.298 255ZM207 120C207 72.133 224.887 29.201 253.209 0 224.887 29.201 207 72.133 207 120M430.791 0C437.889 7.318 444.33 15.498 450 24.404 444.33 15.498 437.889 7.318 430.791 0"/>
+</clipPath>
+<clipPath id="clip_13">
+<path transform="matrix(1,0,0,-1,0,255)" d="M161 247.5V7.5H401.398L442.125 127.5 401.398 247.5Z"/>
+</clipPath>
+<clipPath id="clip_14">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0-92.398H522V332.398H0Z"/>
+</clipPath>
+<clipPath id="clip_15">
+<path transform="matrix(1,0,0,-1,0,255)" d="M203.03 255C177.397 218.3 162 171.271 162 120 162 171.271 177.397 218.3 203.03 255ZM162 120C162 75.473 173.616 34.14 193.46 0 173.616 34.14 162 75.473 162 120"/>
+</clipPath>
+<clipPath id="clip_16">
+<path transform="matrix(1,0,0,-1,0,255)" d="M139 247.5V7.5H401.398L442.125 127.5 401.398 247.5Z"/>
+</clipPath>
+<clipPath id="clip_17">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0-118.949H544.5V358.949H0Z"/>
+</clipPath>
+<clipPath id="clip_18">
+<path transform="matrix(1,0,0,-1,0,255)" d="M174.892 255C152.567 216.592 139.5 170.092 139.5 120 139.5 170.092 152.567 216.592 174.892 255ZM139.5 120C139.5 76.262 149.462 35.263 166.849 0 149.462 35.263 139.5 76.262 139.5 120"/>
+</clipPath>
+<clipPath id="clip_19">
+<path transform="matrix(1,0,0,-1,0,255)" d="M116 247.5V7.5H401.398L442.125 127.5 401.398 247.5Z"/>
+</clipPath>
+<clipPath id="clip_20">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0-145.5H567V385.5H0Z"/>
+</clipPath>
+<clipPath id="clip_21">
+<path transform="matrix(1,0,0,-1,0,255)" d="M148.216 255C128.38 215.442 117 169.295 117 120 117 169.295 128.38 215.442 148.216 255ZM117 120C117 76.817 125.738 36.04 141.239 0 125.738 36.04 117 76.817 117 120"/>
+</clipPath>
+<clipPath id="clip_22">
+<path transform="matrix(1,0,0,-1,0,255)" d="M272 201H290V229H272Z"/>
+</clipPath>
+<clipPath id="clip_23">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_24">
+<path transform="matrix(1,0,0,-1,0,255)" d="M377 234H390V244H377Z"/>
+</clipPath>
+<clipPath id="clip_25">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_26">
+<path transform="matrix(1,0,0,-1,0,255)" d="M317 127H333V129H317Z"/>
+</clipPath>
+<clipPath id="clip_27">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_28">
+<path transform="matrix(1,0,0,-1,0,255)" d="M54 194H80V207H54Z"/>
+</clipPath>
+<clipPath id="clip_29">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_30">
+<path transform="matrix(1,0,0,-1,0,255)" d="M129 120H152V123.001H129Z"/>
+</clipPath>
+<clipPath id="clip_31">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_32">
+<path transform="matrix(1,0,0,-1,0,255)" d="M61 217H81V230.001H61Z"/>
+</clipPath>
+<clipPath id="clip_33">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_34">
+<path transform="matrix(1,0,0,-1,0,255)" d="M360 202H382V216H360Z"/>
+</clipPath>
+<clipPath id="clip_35">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_36">
+<path transform="matrix(1,0,0,-1,0,255)" d="M379 213H383V216H379Z"/>
+</clipPath>
+<clipPath id="clip_37">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_38">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_39">
+<path transform="matrix(1,0,0,-1,0,255)" d="M151 214H169V237.999H151Z"/>
+</clipPath>
+<clipPath id="clip_40">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_41">
+<path transform="matrix(1,0,0,-1,0,255)" d="M429 76H443V85H429Z"/>
+</clipPath>
+<clipPath id="clip_42">
+<path transform="matrix(1,0,0,-1,0,255)" d="M7.5 247.5H401.398L442.125 127.5 401.398 7.5H7.5L47.551 127.5Z"/>
+</clipPath>
+<clipPath id="clip_43">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H465.454V255H0Z"/>
+</clipPath>
+<clipPath id="clip_44">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_45">
+<path transform="matrix(1,0,0,-1,0,255)" d="M408 76V68H421.931L424.646 76Z"/>
+</clipPath>
+<clipPath id="clip_46">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_47">
+<path transform="matrix(1,0,0,-1,0,255)" d="M427 67H431.001V70.001H427Z"/>
+</clipPath>
+<clipPath id="clip_48">
+<path transform="matrix(1,0,0,-1,0,255)" d="M7.5 247.5H401.398L442.125 127.5 401.398 7.5H7.5L47.551 127.5Z"/>
+</clipPath>
+<clipPath id="clip_49">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_50">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_51">
+<path transform="matrix(1,0,0,-1,0,255)" d="M88 89H104V95H88Z"/>
+</clipPath>
+<clipPath id="clip_52">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_53">
+<path transform="matrix(1,0,0,-1,0,255)" d="M224 11H227V25H224Z"/>
+</clipPath>
+<clipPath id="clip_54">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_55">
+<path transform="matrix(1,0,0,-1,0,255)" d="M223 10H227V14.000999H223Z"/>
+</clipPath>
+<clipPath id="clip_56">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_57">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_58">
+<path transform="matrix(1,0,0,-1,0,255)" d="M117 214H139V236H117Z"/>
+</clipPath>
+<clipPath id="clip_59">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_60">
+<path transform="matrix(1,0,0,-1,0,255)" d="M330 198H344.999V208H330Z"/>
+</clipPath>
+<clipPath id="clip_61">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_62">
+<path transform="matrix(1,0,0,-1,0,255)" d="M404 233H406.319L404 239.834Z"/>
+</clipPath>
+<clipPath id="clip_63">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_64">
+<path transform="matrix(1,0,0,-1,0,255)" d="M347 121H379.999V124.001H347Z"/>
+</clipPath>
+<clipPath id="clip_65">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_66">
+<path transform="matrix(1,0,0,-1,0,255)" d="M284 20H299.999V43H284Z"/>
+</clipPath>
+<clipPath id="clip_67">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_68">
+<path transform="matrix(1,0,0,-1,0,255)" d="M135 95H163V106H135Z"/>
+</clipPath>
+<clipPath id="clip_69">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_70">
+<path transform="matrix(1,0,0,-1,0,255)" d="M48 206H69.001V217H48Z"/>
+</clipPath>
+<clipPath id="clip_71">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 6H450V261H0Z"/>
+</clipPath>
+<clipPath id="clip_72">
+<path transform="matrix(1,0,0,-1,0,255)" d="M65 181H98V196H65Z"/>
+</clipPath>
+<clipPath id="clip_73">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_74">
+<path transform="matrix(1,0,0,-1,0,255)" d="M98 206H117V219.999H98Z"/>
+</clipPath>
+<clipPath id="clip_75">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_76">
+<path transform="matrix(1,0,0,-1,0,255)" d="M42 233H66.999V247.5H42Z"/>
+</clipPath>
+<clipPath id="clip_77">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_78">
+<path transform="matrix(1,0,0,-1,0,255)" d="M384 246V234H402V245.726L401.907 246Z"/>
+</clipPath>
+<clipPath id="clip_79">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_80">
+<path transform="matrix(1,0,0,-1,0,255)" d="M355 101H377.001V106H355Z"/>
+</clipPath>
+<clipPath id="clip_81">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_82">
+<path transform="matrix(1,0,0,-1,0,255)" d="M436 117V114H437.543L438.561 117Z"/>
+</clipPath>
+<clipPath id="clip_83">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H453.845V255H0Z"/>
+</clipPath>
+<clipPath id="clip_84">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_85">
+<path transform="matrix(1,0,0,-1,0,255)" d="M383 187H397.999V195H383Z"/>
+</clipPath>
+<clipPath id="clip_86">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_87">
+<path transform="matrix(1,0,0,-1,0,255)" d="M285 177H304V195H285Z"/>
+</clipPath>
+<clipPath id="clip_88">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_89">
+<path transform="matrix(1,0,0,-1,0,255)" d="M203 35H208.999V50H203Z"/>
+</clipPath>
+<clipPath id="clip_90">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_91">
+<path transform="matrix(1,0,0,-1,0,255)" d="M7 132H32V135H7Z"/>
+</clipPath>
+<clipPath id="clip_92">
+<path transform="matrix(1,0,0,-1,0,255)" d="M7.5 247.5H401.398L442.125 127.5 401.398 7.5H7.5L47.551 127.5Z"/>
+</clipPath>
+<clipPath id="clip_93">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-2.33469 0H450V255H-2.33469Z"/>
+</clipPath>
+<clipPath id="clip_94">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_95">
+<path transform="matrix(1,0,0,-1,0,255)" d="M92 80H117V90H92Z"/>
+</clipPath>
+<clipPath id="clip_96">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_97">
+<path transform="matrix(1,0,0,-1,0,255)" d="M38 69H63V78H38Z"/>
+</clipPath>
+<clipPath id="clip_98">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_99">
+<path transform="matrix(1,0,0,-1,0,255)" d="M319 137H343V142H319Z"/>
+</clipPath>
+<clipPath id="clip_100">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_101">
+<path transform="matrix(1,0,0,-1,0,255)" d="M53 34H78V47.999H53Z"/>
+</clipPath>
+<clipPath id="clip_102">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_103">
+<path transform="matrix(1,0,0,-1,0,255)" d="M39.529 188H64.528V200H39.529Z"/>
+</clipPath>
+<clipPath id="clip_104">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-8.47145-10H441.529V245H-8.47145Z"/>
+</clipPath>
+<clipPath id="clip_105">
+<path transform="matrix(1,0,0,-1,0,255)" d="M184 64H191V74H184Z"/>
+</clipPath>
+<clipPath id="clip_106">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_107">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_108">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_109">
+<path transform="matrix(1,0,0,-1,0,255)" d="M195 127.5C195 183.004 210.445 228 229.5 228 248.555 228 264 183.004 264 127.5 264 183.004 248.555 228 229.5 228 210.445 228 195 183.004 195 127.5M264 127.5V127.5C264 127.5 264 127.5 264 127.5M229.5 27C210.445 27 195 71.996 195 127.5 195 71.996 210.445 27 229.5 27 248.555 27 264 71.996 264 127.5 264 71.996 248.555 27 229.5 27M264 127.5V127.5C264 127.5 264 127.5 264 127.5"/>
+</clipPath>
+<clipPath id="clip_110">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_111">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_112">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_113">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_114">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_115">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_116">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_117">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_118">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_119">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_120">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_121">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_122">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_123">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_124">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_125">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_126">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_127">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_128">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_129">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_130">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_131">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_132">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_133">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_134">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 0H450V255H0Z"/>
+</clipPath>
+<clipPath id="clip_135">
+<path transform="matrix(1,0,0,-1,0,255)" d="M0 255H450V0H0Z"/>
+</clipPath>
+<clipPath id="clip_136">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-268 248H-27V7H-268Z"/>
+</clipPath>
+<clipPath id="clip_137">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-434.602 247.5H-55.398L-27.5 219.602V35.398L-55.398 7.5H-434.602L-462.5 35.398V219.602Z"/>
+</clipPath>
+<clipPath id="clip_138">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-470-39.301H2.5V279.301H-470Z"/>
+</clipPath>
+<clipPath id="clip_139">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-60.798 255C-44.541 242.952-30.617 226.933-20 208.088-30.617 226.933-44.541 242.952-60.798 255ZM-204.202 255C-242.225 226.821-267.5 176.894-267.5 120-267.5 176.894-242.225 226.821-204.202 255ZM-267.5 120C-267.5 72.133-249.613 29.201-221.291 0-249.613 29.201-267.5 72.133-267.5 120M-43.709 0C-34.657 9.333-26.677 20.06-20 31.912-26.677 20.06-34.657 9.333-43.709 0"/>
+</clipPath>
+<clipPath id="clip_140">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-313 248H-27V7H-313Z"/>
+</clipPath>
+<clipPath id="clip_141">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-434.602 247.5H-55.398L-27.5 219.602V35.398L-55.398 7.5H-434.602L-462.5 35.398V219.602Z"/>
+</clipPath>
+<clipPath id="clip_142">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-470-92.398H47.5V332.398H-470Z"/>
+</clipPath>
+<clipPath id="clip_143">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-271.47 255C-297.103 218.3-312.5 171.271-312.5 120-312.5 171.271-297.103 218.3-271.47 255ZM-312.5 120C-312.5 75.473-300.884 34.14-281.04 0-300.884 34.14-312.5 75.473-312.5 120"/>
+</clipPath>
+<clipPath id="clip_144">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-336 248H-27V7H-336Z"/>
+</clipPath>
+<clipPath id="clip_145">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-434.602 247.5H-55.398L-27.5 219.602V35.398L-55.398 7.5H-434.602L-462.5 35.398V219.602Z"/>
+</clipPath>
+<clipPath id="clip_146">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-470-118.949H70V358.949H-470Z"/>
+</clipPath>
+<clipPath id="clip_147">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-299.607 255C-321.933 216.592-335 170.092-335 120-335 170.092-321.933 216.592-299.607 255ZM-335 120C-335 76.262-325.038 35.263-307.65 0-325.038 35.263-335 76.262-335 120"/>
+</clipPath>
+<clipPath id="clip_148">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-358 248H-27V7H-358Z"/>
+</clipPath>
+<clipPath id="clip_149">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-434.602 247.5H-55.398L-27.5 219.602V35.398L-55.398 7.5H-434.602L-462.5 35.398V219.602Z"/>
+</clipPath>
+<clipPath id="clip_150">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-470-145.5H92.5V385.5H-470Z"/>
+</clipPath>
+<clipPath id="clip_151">
+<path transform="matrix(1,0,0,-1,0,255)" d="M-326.284 255C-346.12 215.442-357.5 169.295-357.5 120-357.5 169.295-346.12 215.442-326.284 255ZM-357.5 120C-357.5 76.817-348.762 36.04-333.261 0-348.762 36.04-357.5 76.817-357.5 120"/>
+</clipPath>
+</defs>
+<g>
+<g inkscape:groupmode="layer" inkscape:label="Layer 1">
+<path transform="matrix(1,0,0,-1,6,6)" d="M0 0H396L438-121.5 396-243H0L40.5-121.5Z" fill="none"/>
+<path transform="matrix(1,0,0,-1,6,6)" stroke-width="1.95" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0H396L438-121.5 396-243H0L40.5-121.5 0 0Z"/>
+<g clip-path="url(#clip_1)">
+<g opacity=".320007">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<image x="274" y="55" width="136" height="160" xlink:href="data:image/png;base64,
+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
+ML8awAAAAABJRU5ErkJggg=="/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_4)">
+<g opacity=".419998">
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+<image x="252" y="28" width="180" height="214" xlink:href="data:image/png;base64,
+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"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_7)">
+<g opacity=".520004">
+<g clip-path="url(#clip_8)">
+<g clip-path="url(#clip_9)">
+<image x="229" y="7" width="214" height="241" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAANYAAADxCAYAAAC3SkmgAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAPDElEQVR4nO3d+b8dNRnHcf5Td3CtuOCGAqWFcinQXm5LKa1YtWL1
+ilhxwV2xilvFfdd/5XrvyZwzM5mcOZnJk8mT5PPD8ye8X0meJN/nnrf87+ioV/89
+rv9Y9W9Tb/1Xp/7Z1D869fem/tavt/31uP5i1Z+b+lOn/tivt/+hqTc79fum7nbq
+d0391tQ71vWb4/q1Vb9q6o1O/dLUO39h1Z1O/byp1zv1M1Pv+qlVPzmuH1v1o6Z+
+2Na9P2jq+1Z977hes+q7TX3n6Oi+dX3bqm8d16tWfbOp20dH717XN5p6pVNfb+pl
+q75m6j2HnfpqU1/p1C2rvmzqvS916ktN3ezUF5v6Qr/e9/mmbnTqc0292KnPNnXd
+1PvXde24XrDqaqeeb+qKqQ+s67njumzVpaYOOvWsqVP7Vl08rgtHR/eAClQbWKAa
+wpqBqg8rFiobliSquyOobFiSqF4fQWXDcqDawHKhsmF1UN07hsqG1UE1gOVCZcNy
+oTp0oLJhuVC95EC1BZYT1Q0HKgtWD5UN66oHLBeqyw5U22BddMECFahAJYYqPiy2
+gGwBXVvAm0NUi2wBrzpQCW8BW1igAhWoRFGdeuYEFqiKRHUfqJKhGsICFahyROVz
+rloQ1amnu7BABSpQ+aOyYXVQtbBABSpQiaGShRWztT4GK2ZrfQyWR2s9Ciyf1noM
+WD6t9RiwXkwE6yAUFqhABSpRVB98qoEFKlCBSg7VChaoQAUqWVR9WKACFahEULWw
+QAUqUImhun8FC1TJUAU/rAVVclQ2rPtnw8rtvupOIKy591Wu1+qvOVDZsFyoprwB
+HPmw6Hyt7nFf5XytPuVvleu1us99lQuVDWvqa3Wf+yoXqgv+qFpYoAIVqMRQGVg1
+bwED/1ap3AL6/K2KsQX0+VsVYwv4vK4t4BAWqEAFKhFULSxQgQpUYqg+tIKVCtXd
+AlHF/FqfClXo13qFqLzOVQGoWligAtXSqALzKjSi8oOVWwcw1TeQsQ5g4DeQpTuA
+wZFlczuA1x2ofDqAVxyopDqAHpfA21AZWKACFahEUX34vAULVKACVTiqHizOVcrO
+VbcdqHI4V91woFriXHXZgWrhc9UAFqjcqLIN1ywQVcxwTWlUK1igAlXVqGY8V9qF
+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"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_10)">
+<g opacity=".320007">
+<g clip-path="url(#clip_11)">
+<g clip-path="url(#clip_12)">
+<image x="207" y="7" width="236" height="241" xlink:href="data:image/png;base64,
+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"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_13)">
+<g opacity=".520004">
+<g clip-path="url(#clip_14)">
+<g clip-path="url(#clip_15)">
+<image x="162" y="7" width="42" height="241" xlink:href="data:image/png;base64,
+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"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_16)">
+<g opacity=".320007">
+<g clip-path="url(#clip_17)">
+<g clip-path="url(#clip_18)">
+<image x="139" y="7" width="36" height="241" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACQAAADxCAYAAACj8xUEAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAEx0lEQVR4nNXX2VoUMRQEYJ9VYRjAR3LfcAFxwQ1FxQ3XZ0JnAp2c
+5CSd7umcKi/q/v9OV3XPXLj45/R0md9BfvlcCvMzyI9Cvgc5yeSbzNpXlwujMCXQ
+ChgHIsJIkAXmpIwZDpqwNxrGg0gwDgRcVJIvAQhV4hDTgVgwSxByUTFGgsCXKYOM
+FpUHkWAcCDRvNZ9rQUYYCSLAeBBg3hrGgcAlFqBPJRAAkwcZ9+Yco4OAmBRkjSmC
+AIuKMR5EghkGarAoHUSEWTsOQYBFxRgPIsE4EGjeGmb9YyXICpMHGZa4HwTEpCBA
+iUOMBBFgPAi0KB1EhFn/EIGgmBiEWFSM6UAsmH6QMWb9/T8QDaYIMlpUjNFBQMx4
+0MS9yYPAGAkiwHgQaFE6CFxikaMcCITRQQ0+mLWYfpBBicsgMGb9XQgiwHgQYN4a
+pj1o4HUciAhTDzqeEHRUC7LA9FzHgwgelQcRYWZvSyAAJg8CYXQQEJOCDOetgg4L
+IPPrHMYgAowHkWAciAgjQAyYDsSC4QQxYWZvciAQRgcBMSkIjJm9DkEEmOGgkR/M
+XkwCssZkruNAJI8qBRFgPIgE40BEmNmrEgiAyYMM5l0PAmL6QYaPapmXMQiMkSAC
+jAeRYDaWIHCJyyAwRoIIMB4E7o0EEWE2XmRAKIwKQmLGgyYscYhJQGiMADFgOpA5
+pgRCl1jkIAQRYOpANZgVe5OCgCUOMQ5EhNl4ngOBMDoIiOkHNV5UjElBYIwEGc+7
+DCLBOBC4xCLPYhAYI0EEGA8CLSrGOFCrEh+MAD0tgYwf1QKTB4EwOgiImScgICYF
+EWA8yBqjPKrpQCPnrWHmTxYgIowEARaVB5FgHIgIM98PQNbz1jDDQQ1KrIJa/pwY
+cp0liAmTglbBjHlU+yUQAcaDSDAORISZP14VtML7RsPkQUaLijE6CIhJQaDedNkL
+QQQYDyLBOFArTG1v9saAGsxbw0gQAcaDAPPOg8AlFtktgQCYPAiE0UEj/y2MxhRB
+YMzmoxBkPG8N40GAeWsYHWRc4hDjQEQYCSLAeFDDr/dwEGjeah6WQACMAFnPW8N0
+IGSJExATZvNBCJpyUbuVoAiTBxmWOMR4EAnGgZCYIsh43hrGg0CL0kFEmM37JVDj
+eQ8DGS0qxuggIOY/AIExEmT48sthhoMmnngeRIJxIOv3TQGzuROCDF9+OYwHgRYV
+YxyICLN1rwQCYPIgo0XVgYCYFGQ4bw0jQQQYDyLBqCDLRSW5uwA1/npXY2IQ9DJn
+mA7EcJkO1Oxds1MJCjBbd0ogg0XFmDzIaFF1IOMSh5gUBLxMCgJfRoImnPfQEveD
+DBelg4gwW7dDEKjEIaYO1LjEIcaBgIuKMVu3SiAAJg8ymLfAFEGGi4oxw0ANFhVj
+UhCoNzoIfBkJIriMBwEXFWf7ZiWo1aJiTB4Ewugg4xKXQYASh5jtGyGIAONBJBgH
+As1bwyQg60XFGAGyWJTAlEDo3ggQy2WWuV4LMrjMApMHGS0qxuggw0X1g8CY7Wtj
+QA16c46RIAKMB5FgHIgII0EW864GgRY1HDTxZ6EPs311ASLoTT/I+jJnGB0EuowO
+avTB7OtNlyslkMGiYowEITEJCNybc4wDEWEuCxABZpG/xosE8MpZ3AwAAAAASUVO
+RK5CYII="/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_19)">
+<g opacity=".419998">
+<g clip-path="url(#clip_20)">
+<g clip-path="url(#clip_21)">
+<image x="117" y="7" width="32" height="241" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACAAAADxCAYAAACqGLV+AAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAEg0lEQVR4nM3VV3bbMBCFYe01kizZi0pzeu9xem+bcg6JAwIUBkMQ
+xNyrBzz/3wwBaXXl3+Xl6PxVzp/o/FbOr/FZ/8yfVVXcBKDFjaZf//AAwuRd3BRQ
+EncAYlwHWMSLAcbfXQcA4ykAtHYsQImvv8cAdHwEIKy+izsA+NLF8RQAjq+/xQBC
+PABI8dmAJvEEAHpuUlwHNH5uUjwPMP7uOgAYTwGgtQ/nawwAT97FswCrG58HEFYf
+AKTViwB0fPMlAjDiA4AV7wEWfzBtAI2fmxSvBzSK5wGguAwAxlMAOL75HAMI8QAA
+3fg6gGHcAYjxzScNAIjnAaC4DADGU0CjP5g2AEB8DCDEA4AUdwBifPMxBhDiAUCK
+HwmAGNcBgPjmQw4AissAYDwFgONHBiDEA4AUdwBiPAGg49v3EaBJ/BAwER8AjMmP
+B8CMb99pAEA8D7COqwBgPAWA1i4DCPEjApDiDkCMjwGAG5+cCw9o/AdTGncAwtp9
+nAO4KAUA4tu3OQAoLgMMb/xhPAWA42MAIZ4HgOIBALx0KYAYTwEGv3RafPsmBgC/
+u48HAHjtPu4ApMnnAwymVwHm8dfuiADE5FmA1XOT4gkAceni+EkMQK7dxwcAY/I8
+ADh9D0A9Nyl+8ioGoOMjAOC5SfEygGHcAYAX7jBuA5i4dGUA0PQyADS5DDB8bvMB
+hmsfzssYQIg7APDCHcaXASovXRxPAeDpT17EAPDkXTwAAM9NijsAYe1lAEC8HND4
+u08DQHEZAFq9DABO3p/nMcD4uUnxAACv3ccdAB1XAaDvPpxnMYAQzwKsv/sYQJpc
+BBTHG0zenV0MQK7dxwdAdXzB6vMAYLwHMOO7p7WAhd89BRAm92eFem51AOP47okG
+AMTzAOPvrgOA8WmA4epTAHjyMaA2vmDyPAAYdwBifPc4BqDj1YCFly6OBwBh9QFA
+mrw/jzSA8eQ6wPDSxXEZYL32KJ4CQGsvAxhdujyAMH0AECYPANLkMgA8/e6hB2hh
+o8m7uAho/UOjxR0AvXYNgFx9d/YPIgDiwh3GBwBj8jaAFhuw+IcrnV4HGMR1APDi
+TQMAqw8A0uQyADh5f+7HAOPnpgMIk/uzQj235QCD+P6eBjBevQ6o/G+fG5cBoMll
+ADg+BhDiAQB4blJcBgDjDmAdpwOU+P6uBxi/9Vy8DGAYd4AW8ZlrLwMYffMygEW8
+FmDx3XUAaPUyADh5f+7EAEI8AMBr93EHIMYTAHL13Tm9XQtoNP0AYEzuz4oZnwdo
+uPYyACCeByz8gylZfR4A+O7lAMPVpwDw5Ke33FlZxesBwLgDEOMmgDnx0/MYgJ7+
+PAYQVh8A1mvPTD4NMFz7NAAUXwyo+ebTAGA8BQBX35+bMQA8eRcPAMLkAUCM64AG
+v3KTgBuFAKt4HgBYfR4AWr0MsA4fxMcA4NpTACkuAqy/eQogxs+u1wIarH4EQE/u
+4/MBDScfAMz42TUNYHTpygCgeBnAaPV5AHD6MaDhH0zJ5DoAFA8A67gKAH9zHdD4
+Z3YqfnY1BoBX7wH/AWPUZmk1q/HSAAAAAElFTkSuQmCC"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_22)">
+<g opacity=".509995">
+<g clip-path="url(#clip_23)">
+<path transform="matrix(1,0,0,-1,273.301,53.324007)" d="M0 0 15.597 26.472"/>
+<path transform="matrix(1,0,0,-1,273.301,53.324007)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 15.597 26.472"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_24)">
+<g opacity=".559998">
+<g clip-path="url(#clip_25)">
+<path transform="matrix(1,0,0,-1,378.074,20.102005)" d="M0 0 11.102 8.028"/>
+<path transform="matrix(1,0,0,-1,378.074,20.102005)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 11.102 8.028"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_26)">
+<g opacity=".479996">
+<g clip-path="url(#clip_27)">
+<path transform="matrix(1,0,0,-1,317.9997,126.97681)" d="M0 0 14.398 .153Z"/>
+<path transform="matrix(1,0,0,-1,318,126.977008)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 14.398 .153"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_28)">
+<g opacity=".380005">
+<g clip-path="url(#clip_29)">
+<path transform="matrix(1,0,0,-1,79.125,59.852006)" d="M0 0-24.227 10.875"/>
+<path transform="matrix(1,0,0,-1,79.125,59.852006)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-24.227 10.875"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_30)">
+<g opacity=".559998">
+<g clip-path="url(#clip_31)">
+<path transform="matrix(1,0,0,-1,151.648,132.676)" d="M0 0-22.273-1.5"/>
+<path transform="matrix(1,0,0,-1,151.648,132.676)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-22.273-1.5"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_32)">
+<g opacity=".360001">
+<g clip-path="url(#clip_33)">
+<path transform="matrix(1,0,0,-1,79.875,37.125)" d="M0 0-18.602 11.176"/>
+<path transform="matrix(1,0,0,-1,79.875,37.125)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-18.602 11.176"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_34)">
+<g opacity=".389999">
+<g clip-path="url(#clip_35)">
+<path transform="matrix(1,0,0,-1,360.375,52.125)" d="M0 0 20.551 11.773"/>
+<path transform="matrix(1,0,0,-1,360.375,52.125)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 20.551 11.773"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_36)">
+<g opacity=".389999">
+<g clip-path="url(#clip_37)">
+<g clip-path="url(#clip_38)">
+<path transform="matrix(1,0,0,-1,382.273,40.352006)" d="M0 0C0-.742-.601-1.347-1.347-1.347-2.093-1.347-2.699-.742-2.699 0-2.699 .747-2.093 1.352-1.347 1.352-.601 1.352 0 .747 0 0" fill="__C__"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_39)">
+<g opacity=".570007">
+<g clip-path="url(#clip_40)">
+<path transform="matrix(1,0,0,-1,167.699,40.125)" d="M0 0-15.898 22.648"/>
+<path transform="matrix(1,0,0,-1,167.699,40.125)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-15.898 22.648"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_41)">
+<g clip-path="url(#clip_42)">
+<g opacity=".559998">
+<g clip-path="url(#clip_43)">
+<path transform="matrix(1,0,0,-1,450,174.9656)" d="M0 0-20.176 4.341Z"/>
+<g clip-path="url(#clip_44)">
+<path transform="matrix(1,0,0,-1,429.824,170.625)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 35.551-7.648"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_45)">
+<g opacity=".559998">
+<g clip-path="url(#clip_46)">
+<path transform="matrix(1,0,0,-1,408.301,180.22699)" d="M0 0 20.699-6.148"/>
+<path transform="matrix(1,0,0,-1,408.301,180.22699)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 20.699-6.148"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_47)">
+<g clip-path="url(#clip_48)">
+<g opacity=".559998">
+<g clip-path="url(#clip_49)">
+<g clip-path="url(#clip_50)">
+<path transform="matrix(1,0,0,-1,430.352,186.375)" d="M0 0C0-.746-.606-1.352-1.352-1.352-2.098-1.352-2.704-.746-2.704 0-2.704 .746-2.098 1.352-1.352 1.352-.606 1.352 0 .746 0 0" fill="__C__"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_51)">
+<g opacity=".520004">
+<g clip-path="url(#clip_52)">
+<path transform="matrix(1,0,0,-1,103.574,160.574)" d="M0 0-15.148-3.977"/>
+<path transform="matrix(1,0,0,-1,103.574,160.574)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-15.148-3.977"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_53)">
+<g opacity=".350006">
+<g clip-path="url(#clip_54)">
+<path transform="matrix(1,0,0,-1,225.0738,243.2271)" d="M0 0 .528 12.301Z"/>
+<path transform="matrix(1,0,0,-1,225.602,230.926)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-.528-12.301"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_55)">
+<g opacity=".350006">
+<g clip-path="url(#clip_56)">
+<g clip-path="url(#clip_57)">
+<path transform="matrix(1,0,0,-1,226.426,243.227)" d="M0 0C0-.742-.606-1.347-1.352-1.347-2.098-1.347-2.699-.742-2.699 0-2.699 .747-2.098 1.352-1.352 1.352-.606 1.352 0 .747 0 0" fill="__C__"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_58)">
+<g opacity=".389999">
+<g clip-path="url(#clip_59)">
+<path transform="matrix(1,0,0,-1,138.301,39.675996)" d="M0 0-20.926 20.102"/>
+<path transform="matrix(1,0,0,-1,138.301,39.675996)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-20.926 20.102"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_60)">
+<g opacity=".470001">
+<g clip-path="url(#clip_61)">
+<path transform="matrix(1,0,0,-1,331.273,56.550996)" d="M0 0 12.903 9"/>
+<path transform="matrix(1,0,0,-1,331.273,56.550996)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 12.903 9"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_62)">
+<g opacity=".330002">
+<g clip-path="url(#clip_63)">
+<path transform="matrix(1,0,0,-1,404.551,21.449006)" d="M0 0 29.176 17.699"/>
+<path transform="matrix(1,0,0,-1,404.551,21.449006)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 29.176 17.699"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_64)">
+<g opacity=".539993">
+<g clip-path="url(#clip_65)">
+<path transform="matrix(1,0,0,-1,347.625,131.625)" d="M0 0 31.875-1.125"/>
+<path transform="matrix(1,0,0,-1,347.625,131.625)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 31.875-1.125"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_66)">
+<g opacity=".330002">
+<g clip-path="url(#clip_67)">
+<path transform="matrix(1,0,0,-1,285,213.227)" d="M0 0 13.801-21.222"/>
+<path transform="matrix(1,0,0,-1,285,213.227)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 13.801-21.222"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_68)">
+<g opacity=".369995">
+<g clip-path="url(#clip_69)">
+<path transform="matrix(1,0,0,-1,162.227,150)" d="M0 0-26.704-8.926"/>
+<path transform="matrix(1,0,0,-1,162.227,150)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-26.704-8.926"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_70)">
+<g opacity=".350006">
+<g clip-path="url(#clip_71)">
+<path transform="matrix(1,0,0,-1,68.625,47.699007)" d="M0 0-19.727 9"/>
+<path transform="matrix(1,0,0,-1,68.625,47.699007)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-19.727 9"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_72)">
+<g opacity=".410004">
+<g clip-path="url(#clip_73)">
+<path transform="matrix(1,0,0,-1,96.824,72.897998)" d="M0 0-30.824 12.75"/>
+<path transform="matrix(1,0,0,-1,96.824,72.897998)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-30.824 12.75"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_74)">
+<g opacity=".399994">
+<g clip-path="url(#clip_75)">
+<path transform="matrix(1,0,0,-1,115.875,47.772996)" d="M0 0-17.25 12"/>
+<path transform="matrix(1,0,0,-1,115.875,47.772996)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-17.25 12"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_76)">
+<g opacity=".479996">
+<g clip-path="url(#clip_77)">
+<path transform="matrix(1,0,0,-1,66.148,21.147995)" d="M0 0-23.171 15.074"/>
+<path transform="matrix(1,0,0,-1,66.148,21.147995)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-23.171 15.074"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_78)">
+<g opacity=".570007">
+<g clip-path="url(#clip_79)">
+<path transform="matrix(1,0,0,-1,384.977,20.477005)" d="M0 0 15.898 10.954"/>
+<path transform="matrix(1,0,0,-1,384.977,20.477005)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 15.898 10.954"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_80)">
+<g opacity=".470001">
+<g clip-path="url(#clip_81)">
+<path transform="matrix(1,0,0,-1,355.574,149.699)" d="M0 0 20.403-3.602"/>
+<path transform="matrix(1,0,0,-1,355.574,149.699)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 20.403-3.602"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_82)">
+<g opacity=".580002">
+<g clip-path="url(#clip_83)">
+<path transform="matrix(1,0,0,-1,450,139.9632)" d="M0 0-13.727 .764Z"/>
+<g clip-path="url(#clip_84)">
+<path transform="matrix(1,0,0,-1,436.273,139.199)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 17.551-.977"/>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_85)">
+<g opacity=".5">
+<g clip-path="url(#clip_86)">
+<path transform="matrix(1,0,0,-1,383.625,66.602008)" d="M0 0 14.023 5.477"/>
+<path transform="matrix(1,0,0,-1,383.625,66.602008)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 14.023 5.477"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_87)">
+<g opacity=".529999">
+<g clip-path="url(#clip_88)">
+<path transform="matrix(1,0,0,-1,285.824,77.175998)" d="M0 0 17.778 15.824"/>
+<path transform="matrix(1,0,0,-1,285.824,77.175998)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 17.778 15.824"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_89)">
+<g opacity=".580002">
+<g clip-path="url(#clip_90)">
+<path transform="matrix(1,0,0,-1,207.602,205.5)" d="M0 0-3.977-14.102"/>
+<path transform="matrix(1,0,0,-1,207.602,205.5)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-3.977-14.102"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_91)">
+<g clip-path="url(#clip_92)">
+<g opacity=".320007">
+<g clip-path="url(#clip_93)">
+<path transform="matrix(1,0,0,-1,0,121.3389)" d="M0 0 31.949-.911Z"/>
+<g clip-path="url(#clip_94)">
+<path transform="matrix(1,0,0,-1,31.949,122.25)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-34.273 .977"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_95)">
+<g opacity=".300003">
+<g clip-path="url(#clip_96)">
+<path transform="matrix(1,0,0,-1,116.023,165.75)" d="M0 0-23.324-7.875"/>
+<path transform="matrix(1,0,0,-1,116.023,165.75)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-23.324-7.875"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_97)">
+<g opacity=".429993">
+<g clip-path="url(#clip_98)">
+<path transform="matrix(1,0,0,-1,62.102,178.35199)" d="M0 0-23.25-7.046"/>
+<path transform="matrix(1,0,0,-1,62.102,178.35199)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-23.25-7.046"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_99)">
+<g opacity=".309998">
+<g clip-path="url(#clip_100)">
+<path transform="matrix(1,0,0,-1,319.727,116.852008)" d="M0 0 22.875 2.704"/>
+<path transform="matrix(1,0,0,-1,319.727,116.852008)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 22.875 2.704"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_101)">
+<g opacity=".460007">
+<g clip-path="url(#clip_102)">
+<path transform="matrix(1,0,0,-1,77.324,207.75)" d="M0 0-23.324-12.301"/>
+<path transform="matrix(1,0,0,-1,77.324,207.75)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-23.324-12.301"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_103)">
+<g opacity=".440002">
+<g clip-path="url(#clip_104)">
+<path transform="matrix(1,0,0,-1,63.7556,66.477008)" d="M0 0-23.778 10.727"/>
+<path transform="matrix(1,0,0,-1,63.7556,66.477008)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-23.778 10.727"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_105)">
+<g opacity=".419998">
+<g clip-path="url(#clip_106)">
+<path transform="matrix(1,0,0,-1,190.125,182.10199)" d="M0 0-5.625-7.875"/>
+<path transform="matrix(1,0,0,-1,190.125,182.10199)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0-5.625-7.875"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_107)">
+<path transform="matrix(1,0,0,-1,269.25,127.5)" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0C0-59.234-17.797-107.25-39.75-107.25-61.703-107.25-79.5-59.234-79.5 0-79.5 59.234-61.703 107.25-39.75 107.25-17.797 107.25 0 59.234 0 0Z"/>
+<g opacity=".699997">
+<g clip-path="url(#clip_108)">
+<g clip-path="url(#clip_109)">
+<image x="195" y="27" width="69" height="201" xlink:href="data:image/png;base64,
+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"/>
+</g>
+</g>
+</g>
+<path transform="matrix(1,0,0,-1,221.18,59.391008)" d="M0 0H-3.782V2.594H-.188V3.59H-3.782V5.942H-.168V6.942H-4.672C-4.895 6.942-4.957 6.879-4.957 6.657V-.714C-4.957-.933-4.895-.996-4.672-.996H0ZM6.722 3.075 9.328 6.942H7.879L6.008 4 4.14 6.942H2.691L5.293 3.075 2.629-.996H4.054L6.008 2.141 7.961-.996H9.39ZM13.508 6.973H12.343V-.9959998H13.508ZM20.168 5.942H22.488V6.942H16.66V5.942H19.004V-.996H20.168Z" fill="__C__"/>
+<g opacity=".350006">
+<g clip-path="url(#clip_110)">
+<g clip-path="url(#clip_111)">
+<path transform="matrix(1,0,0,-1,219.75,194.25)" stroke-width="1.35" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 4.5-4.5 0-9"/>
+</g>
+</g>
+</g>
+<g opacity=".649994">
+<g clip-path="url(#clip_112)">
+<g clip-path="url(#clip_113)">
+<path transform="matrix(1,0,0,-1,226.5,194.25)" stroke-width="1.35" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 4.5-4.5 0-9"/>
+</g>
+</g>
+</g>
+<g opacity=".949997">
+<g clip-path="url(#clip_114)">
+<g clip-path="url(#clip_115)">
+<path transform="matrix(1,0,0,-1,233.25,194.25)" stroke-width="1.35" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 4.5-4.5 0-9"/>
+</g>
+</g>
+</g>
+<path transform="matrix(1,0,0,-1,353.59,17.703995)" d="M0 0H-1.226V-3.344H-2.23V-.183H-3.445V-9.609H-2.23V-4.59H-1.226V-10.082H0ZM-3.758-6.277C-3.949-6.324-4.289-6.371-4.648-6.414-5.008-6.461-5.402-6.504-5.715-6.504L-6.64-6.515V-1.687H-4.32V-.633H-7.562C-7.797-.633-7.875-.722-7.875-.945V-7.304C-7.875-7.539-7.808-7.617-7.574-7.617H-6.558C-6.414-7.617-6.301-7.617-6.222-7.605-5.828-7.605-5.324-7.574-4.871-7.527-4.41-7.484-3.984-7.414-3.758-7.359ZM9.746 .031H6.606V-.926H9.746ZM11.141-1.543H5.258V-2.523H11.141ZM10.813-4.683C10.813-4.199 10.59-3.793 10.129-3.457 9.676-3.117 9.035-2.949 8.192-2.949 7.348-2.949 6.695-3.117 6.246-3.457 5.797-3.793 5.57-4.199 5.57-4.683 5.57-5.164 5.797-5.57 6.246-5.918 6.707-6.258 7.348-6.426 8.192-6.426 9.012-6.426 9.668-6.258 10.129-5.918 10.59-5.57 10.813-5.164 10.813-4.683M9.137-5.277C8.902-5.402 8.586-5.469 8.192-5.469 7.383-5.469 6.875-5.222 6.875-4.683 6.875-4.187 7.383-3.894 8.192-3.894 8.969-3.894 9.508-4.187 9.508-4.683 9.508-4.965 9.387-5.152 9.137-5.277M13.199-4.097H14.516V-2.972H13.199V-.012H11.926V-7.484H13.199ZM13.492-8.808H7.922V-7.023H6.617V-9.574C6.617-9.812 6.684-9.89 6.922-9.89H13.492ZM20.414-1.488H22.664V-4.3320004H20.414ZM23.914-.734C23.914-.519 23.813-.418 23.598-.418H19.492C19.254-.418 19.176-.508 19.176-.734V-5.097C19.176-5.336 19.242-5.402 19.481-5.402H23.598C23.824-5.402 23.914-5.324 23.914-5.086ZM26.996-.012H25.735V-7.359H26.996ZM27.199-8.808H21.492V-6.426H20.211V-9.574C20.211-9.812 20.278-9.89 20.516-9.89H27.199ZM40.149-6.762C40.149-6.551 40.047-6.449 39.836-6.449H37.215V-4.871H41.309V-3.793H39.867C39.969-3.297 40.082-2.722 40.172-2.152 40.25-1.597 40.32-1.035 40.352-.586 40.352-.371 40.25-.273 40.039-.273H33.028V-1.34H39.004C39.004-1.621 38.945-2.027 38.891-2.476 38.813-2.914 38.731-3.386 38.641-3.793H32.028V-4.871H35.863V-6.449H33.028V-7.527H38.856V-10.125H40.149Z" fill="#0b1422"/>
+<path transform="matrix(1,0,0,-1,73.5,105)" stroke-width=".825" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="__C__" d="M0 0H75L100.5-22.5H111"/>
+<path transform="matrix(1,0,0,-1,274.5,127.5)" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="__C__" d="M0 0H12L39-28.5H108"/>
+<path transform="matrix(1,0,0,-1,75.898,105)" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0" fill="#f6f9fd"/>
+<path transform="matrix(1,0,0,-1,75.898,105)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0Z"/>
+<path transform="matrix(1,0,0,-1,150.898,105)" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0" fill="#f6f9fd"/>
+<path transform="matrix(1,0,0,-1,150.898,105)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0Z"/>
+<path transform="matrix(1,0,0,-1,315.898,156)" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0" fill="#f6f9fd"/>
+<path transform="matrix(1,0,0,-1,315.898,156)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0C0-1.324-1.074-2.398-2.398-2.398-3.722-2.398-4.796-1.324-4.796 0-4.796 1.324-3.722 2.398-2.398 2.398-1.074 2.398 0 1.324 0 0Z"/>
+<path transform="matrix(1,0,0,-1,177,123)" stroke-width="1.5" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 7.5-4.5 0-9"/>
+<path transform="matrix(1,0,0,-1,375,151.5)" stroke-width="1.5" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="__C__" d="M0 0 7.5-4.5 0-9"/>
+<g opacity=".399994">
+<g clip-path="url(#clip_116)">
+<g clip-path="url(#clip_117)">
+<path transform="matrix(1,0,0,-1,89.25,95.918)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".5">
+<g clip-path="url(#clip_118)">
+<g clip-path="url(#clip_119)">
+<path transform="matrix(1,0,0,-1,100.5,95.918)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".600006">
+<g clip-path="url(#clip_120)">
+<g clip-path="url(#clip_121)">
+<path transform="matrix(1,0,0,-1,111.75,95.918)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".699997">
+<g clip-path="url(#clip_122)">
+<g clip-path="url(#clip_123)">
+<path transform="matrix(1,0,0,-1,123,95.918)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".800003">
+<g clip-path="url(#clip_124)">
+<g clip-path="url(#clip_125)">
+<path transform="matrix(1,0,0,-1,134.25,95.918)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".800003">
+<g clip-path="url(#clip_126)">
+<g clip-path="url(#clip_127)">
+<path transform="matrix(1,0,0,-1,325.727,160.418)" d="M0 0 2.332-2.332 0-4.664-2.336-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".699997">
+<g clip-path="url(#clip_128)">
+<g clip-path="url(#clip_129)">
+<path transform="matrix(1,0,0,-1,335.023,160.418)" d="M0 0 2.336-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".600006">
+<g clip-path="url(#clip_130)">
+<g clip-path="url(#clip_131)">
+<path transform="matrix(1,0,0,-1,344.25,160.418)" d="M0 0 2.332-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".5">
+<g clip-path="url(#clip_132)">
+<g clip-path="url(#clip_133)">
+<path transform="matrix(1,0,0,-1,353.477,160.418)" d="M0 0 2.332-2.332 0-4.664-2.336-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+<g opacity=".399994">
+<g clip-path="url(#clip_134)">
+<g clip-path="url(#clip_135)">
+<path transform="matrix(1,0,0,-1,362.773,160.418)" d="M0 0 2.336-2.332 0-4.664-2.332-2.332Z" fill="__C__"/>
+</g>
+</g>
+</g>
+
+
+
+
+<g clip-path="url(#clip_136)">
+<g clip-path="url(#clip_137)">
+<g opacity=".320007">
+<g clip-path="url(#clip_138)">
+<g clip-path="url(#clip_139)">
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_140)">
+<g clip-path="url(#clip_141)">
+<g opacity=".520004">
+<g clip-path="url(#clip_142)">
+<g clip-path="url(#clip_143)">
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_144)">
+<g clip-path="url(#clip_145)">
+<g opacity=".320007">
+<g clip-path="url(#clip_146)">
+<g clip-path="url(#clip_147)">
+</g>
+</g>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_148)">
+<g clip-path="url(#clip_149)">
+<g opacity=".419998">
+<g clip-path="url(#clip_150)">
+<g clip-path="url(#clip_151)">
+</g>
+</g>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Layer 2">
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+__TEXT__</svg>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>PORTAL LENS · 대한민국 관문권</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=IBM+Plex+Sans+KR:wght@300;400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- ① 실제 시야 : 카메라 영상 (안 되면 사진) -->
+    <div id="world">
+      <!-- 기본 배경 : 포탈 터미널 영상 (가로/세로 화면에 맞는 파일을 main.js 가 골라 넣음) -->
+      <video id="bgvid" playsinline muted autoplay loop preload="auto"></video>
+    </div>
+
+    <!-- 데이터 장 (점과 선이 시선 쪽으로 모여듦) -->
+    <canvas id="field"></canvas>
+
+    <!-- ② 렌즈 효과 : 가장자리 어둡게 + 미세한 주사선 -->
+    <div id="lens"></div>
+
+    <!-- ③ HUD : 50mm 화각 원근 안에 떠 있는 화면들 -->
+    <div id="viewport">
+      <div id="space">
+
+        <!-- 상단 고정 상태줄 -->
+        <header id="statusbar" class="float">
+          <div class="sb-left">
+            <span class="dot live"></span>
+            <span>PORTAL LENS</span>
+            <span class="dim" id="net">NET ONLINE</span>
+          </div>
+          <div class="sb-center" id="clock">2326.00.00 00:00:00 KST</div>
+          <div class="sb-right">
+            <button id="sndToggle" class="chip">SOUND OFF</button>
+            <span class="chip lv" id="lvChip">STANDARD</span>
+          </div>
+        </header>
+
+        <!-- 시야 모서리 브래킷 -->
+        <div id="brackets"><i></i><i></i><i></i><i></i></div>
+
+        <!-- [단계 1] 인증 : 고유 패턴 스캔 -->
+        <section id="auth">
+          <div id="iris">
+            <svg viewBox="-150 -150 300 300" id="irisSvg">
+              <defs><radialGradient id="irisFadeG"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="irisFade" maskUnits="userSpaceOnUse" x="-260" y="-260" width="520" height="520"><circle r="250" fill="url(#irisFadeG)"/></mask><linearGradient id="irisOpt2" gradientUnits="userSpaceOnUse" x1="-28" y1="-38" x2="28" y2="38"><stop offset="0" stop-color="#7FEFFF"/><stop offset=".45" stop-color="#7E9BFF"/><stop offset="1" stop-color="#C39BFF"/></linearGradient><linearGradient id="irisOpt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5FE0FF"/><stop offset="0.5" stop-color="#6F8DFF"/><stop offset="1" stop-color="#A47CFF"/></linearGradient></defs>
+              <!-- 생체 신원 구조 : 관문권 2·3층 패턴 (main.js 가 채움) -->
+              <g id="irisPattern"></g>
+              <path id="core" d="M0,-5 L5,0 L0,5 L-5,0 Z" class="f" />
+              <!-- 조준 링 -->
+              <circle r="96" class="ring-dot" />
+              <circle r="96" class="ring-prog" id="irisProg" />
+              <circle r="112" class="ring-spin" />
+              <path id="sweep" d="M0,0 L0,-88" />
+              <g class="ticks">
+                <path d="M-128,-60 L-128,-78 L-110,-78" /><path d="M128,-60 L128,-78 L110,-78" />
+                <path d="M-128,60 L-128,78 L-110,78" /><path d="M128,60 L128,78 L110,78" />
+              </g>
+            </svg>
+          </div>
+          <div id="irisCode"></div>
+          <p id="authMsg">화면을 눌러 고유 패턴 스캔 시작<br /><span class="dim">TAP TO SCAN UNIQUE PATTERN</span></p>
+        </section>
+
+        <!-- [단계 2] 홈 : 탭 카드 4개 -->
+        <section id="home">
+          <div id="welcome" class="float">
+            <img src="/lens/emblem.svg" alt="" class="emblem" />
+            <div>
+              <div class="kr-title">대한민국 관문권</div>
+              <div class="dim mono-s">REPUBLIC OF KOREA · PORTAL PASSPORT</div>
+            </div>
+            <div class="greet">
+              <div><b id="greetName"></b> 님, 인증되었습니다</div>
+              <div class="dim mono-s" id="greetSub"></div>
+            </div>
+          </div>
+          <nav id="tabs"></nav>
+          <div id="reticle"><i></i><i></i><i></i><i></i></div>
+        </section>
+
+        <!-- [단계 3] 상세 화면 -->
+        <section id="detail" class="panel glass">
+          <div class="p-head">
+            <div id="dTitle"></div>
+            <button id="close" class="chip">닫기 ✕</button>
+          </div>
+          <div id="dNav"></div>
+          <div id="dBody"></div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- 사증 확대 보기 -->
+    <div id="lightbox"><div class="lb-body"></div></div>
+
+    <!-- 부팅 화면 -->
+    <div id="boot">
+      <div class="boot-in">
+        <img src="/lens/emblem.svg" alt="" class="boot-emblem" />
+        <div class="boot-title">PORTAL LENS</div>
+        <div id="bootLines"></div>
+        <div class="boot-track"><i id="bootBar"></i></div>
+        <div class="boot-skip">TAP TO SKIP</div>
+      </div>
+    </div>
+
+
+
+    <!-- 커서 -->
+    <div id="cursor"><i></i></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
