@@ -702,3 +702,15 @@ body:not([data-stage="boot"]) #boot { opacity: 0; visibility: hidden; pointer-ev
   .vs b { font-size: 22px; }
   .map-info { min-height: 0; }
 }
+
+/* ---------- 휴대폰 보정 ---------- */
+/* 사증란 캡션 : '국내 이동' 이 두 줄로 끊기지 않게 */
+.stamp figcaption { gap: 8px; }
+.stamp figcaption span:first-child { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 760px) {
+  /* 지도 글자 : 작은 화면에서 외곽선 때문에 뭉개지던 것을 정리하고 코드만 크게 */
+  .pmap text { stroke: none !important; }
+  .pmap .mkr { display: none; }
+  .pmap .mcode { font-size: 24px !important; letter-spacing: .5px; }
+  .pmap .mtick { font-size: 22px !important; }
+}
